@@ -1,0 +1,863 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-06-03T02:05:54.144Z",
+  "activeFeatures": [
+    "demoapp"
+  ],
+  "primaryFeature": "demoapp",
+  "features": {
+    "demoapp": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-06-01T22:58:44.634Z",
+        "lastUpdated": "2026-06-03T02:05:54.144Z"
+      },
+      "lastFile": "/Users/rickyworkDev/sp-sample-01/test-pjt/doctor-pjt/demoapp/src/components/PatientDetail.tsx"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-06-01T22:58:16.471Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-06-03T02:05:54.144Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-06-01T22:58:44.634Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T22:58:57.334Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T22:59:01.429Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T22:59:46.795Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T22:59:52.219Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T22:59:55.324Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T22:59:59.389Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:00:02.403Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:03:32.072Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:03:40.874Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:08:38.850Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:22:13.156Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:22:19.666Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:22:23.000Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:22:27.018Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:22:31.174Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:22:43.559Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:22:46.552Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:22:50.644Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:22:54.634Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:22:57.810Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:23:07.330Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:23:11.428Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:23:15.082Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:23:22.390Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:23:26.059Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:23:29.050Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:23:40.194Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:23:51.363Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:31:54.389Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:32:00.328Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:32:05.376Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:32:12.463Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:34:04.644Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:34:09.154Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:34:15.599Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-01T23:57:08.474Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:02:31.748Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:02:36.884Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:02:40.567Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:03:37.590Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:06:05.500Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:06:09.239Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:06:58.608Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:07:03.337Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:07:38.054Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:09:24.204Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:11:55.717Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:12:04.884Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:13:23.538Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:16:23.151Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:16:41.156Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:16:52.713Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:18:09.625Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:19:25.736Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:20:47.994Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:21:02.596Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:21:11.725Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:22:39.613Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:22:44.152Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:23:19.179Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:23:23.004Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:23:58.346Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:25:33.651Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:26:35.583Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:28:07.552Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:30:12.070Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:30:48.727Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:31:26.679Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:31:38.589Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:32:41.549Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:32:49.602Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:33:00.901Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:33:51.086Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:34:00.514Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:34:42.173Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:35:08.610Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:37:07.182Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:37:11.112Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:37:15.583Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:37:19.163Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:37:35.935Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:37:44.848Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:37:49.375Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:37:55.117Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:37:59.799Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:38:06.172Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:38:10.821Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:39:24.100Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:40:10.615Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:40:16.020Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:40:23.694Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:40:29.016Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:41:42.875Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:41:47.969Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:41:52.669Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:42:00.518Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:42:27.848Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:42:40.065Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:43:41.224Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:44:39.084Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:44:47.327Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:46:44.249Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:48:49.815Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:49:50.132Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:51:06.889Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:51:12.575Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:51:18.310Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:51:24.183Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:51:29.879Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:51:41.820Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T00:53:11.964Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T19:55:01.163Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T21:29:53.150Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T21:31:37.369Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T21:31:43.816Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T21:33:23.268Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T21:33:26.362Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-02T21:33:29.358Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T00:01:08.873Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T00:07:25.647Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T00:07:49.239Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T00:08:15.321Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T00:08:34.883Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T00:09:04.212Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T00:10:09.926Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T00:10:32.382Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T00:10:57.305Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T00:12:24.898Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T01:01:05.723Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T01:01:25.000Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T01:59:41.557Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T02:00:09.051Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T02:00:32.887Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T02:01:05.328Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T02:02:03.587Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T02:02:29.797Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-06-03T02:05:54.144Z",
+      "feature": "demoapp",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}
